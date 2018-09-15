@@ -1,7 +1,7 @@
 Why create your sitemap on every request, wasting precious computing power?
 You need to cache your sitemap with Redis!
 
-`
+``
 	app.dispensary.get('/dispensary_menus.xml', (req, res) => {
 		var sitemap_key = req.subdomains[0] + '_sitemap'
 		app.redis.get(sitemap_key, (err, sitemap_xml) => {
@@ -56,4 +56,4 @@ You need to cache your sitemap with Redis!
 			})
 		})
 	})
-`
+``
