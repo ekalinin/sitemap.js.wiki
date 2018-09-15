@@ -13,9 +13,6 @@ You need to cache your sitemap with Redis!
 * `var redis = require('redis')`
 * `require('bluebird').promisifyAll(redis)`
 * `redis = redis.createClient(redis_conf)`
-* `// app.cache = require('express-redis-cache')({`
-* `//   client: app.redis`
-* `// })`
 * `redis.on('connect', ret => {`
 *   `console.log(app.colors.green('[PASS]') + ' Redis Loaded')`
 * `})`
