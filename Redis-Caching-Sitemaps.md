@@ -18,7 +18,6 @@ You need to cache your sitemap with Redis!
 * `// })`
 * `redis.on('connect', ret => {`
 *   `console.log(app.colors.green('[PASS]') + ' Redis Loaded')`
-*   `loadModels()`
 * `})`
 * `redis.on('error', err => {`
 *   `throw 'Redis Disconnected: ' + err`
